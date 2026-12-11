@@ -123,6 +123,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Game help
 
 - [SearchStone](https://searchstone.io/) - Search Hearthstone cards.
+- [GTA Cheats 6](https://gtacheats6.com) - Searchable GTA cheat codes, button combos, and gameplay guides.
 - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home) - hub containing a multitude of PC game fixes, like widescreen patches, .ini file configs, etc
 
 ## Online games
