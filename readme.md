@@ -133,6 +133,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [The ai games](https://theaigames.com/)
 - [Thinking chess](https://www.bewitched.com/chess/)
 - [WarriorJS](https://warrior.js.org/)
+- [WordJump](https://wordjump.fun/) - A free daily word ladder game: change one letter at a time to climb from the start word to the target word.
 
 ## Related
 
